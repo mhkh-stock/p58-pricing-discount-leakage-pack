@@ -1,0 +1,19 @@
+rule,passed
+line_id unique,True
+no nulls,True
+qty positive,True
+list price positive,True
+cost positive,True
+"promo pct in [0,100)",True
+"negotiated pct in [0,100)",True
+"override pct in [0,100)",True
+12 months present,True
+months in window,True
+6 categories,True
+4 channels,True
+3 segments,True
+12 reps,True
+limits consistent per rep,True
+promo cap consistent per category,True
+order_date month matches month,True
+lines in 8000..15000,True

@@ -1,0 +1,13 @@
+scope,key,limit_pct
+category_promo_cap,Kitchenware,10.0
+category_promo_cap,Bedding & Linen,12.0
+category_promo_cap,Furniture,8.0
+category_promo_cap,Lighting,10.0
+category_promo_cap,Decor & Wall Art,10.0
+category_promo_cap,Bath & Storage,10.0
+rep_negotiated_limit,Junior,6.0
+rep_negotiated_limit,Senior,9.0
+rep_negotiated_limit,Manager,13.0
+rep_override_max,Junior,1.0
+rep_override_max,Senior,3.0
+rep_override_max,Manager,5.0
